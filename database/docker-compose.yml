@@ -3,10 +3,10 @@ services:
     image: mysql:8.4
     restart: unless-stopped
     environment:
-      MYSQL_DATABASE: ${MYSQL_DATABASE:-washbay}
-      MYSQL_USER: ${MYSQL_USER:-washbay}
-      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-washbay}
-      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-root}
+       MYSQL_DATABASE: ${MYSQL_DATABASE:?Set MYSQL_DATABASE in database/.env}
+       MYSQL_USER: ${MYSQL_USER:?Set MYSQL_USER in database/.env}
+       MYSQL_PASSWORD: ${MYSQL_PASSWORD:?Set MYSQL_PASSWORD in database/.env}
+       MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Set MYSQL_ROOT_PASSWORD in database/.env}
     ports:
       - "3306:3306"
     volumes:
