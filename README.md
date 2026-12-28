@@ -219,7 +219,7 @@ cd backend
 $env:DATABASE_URL = 'mysql://USERNAME:PASSWORD@localhost:3306/washbay_test'
 npm run test:integration
 ```
-**Important:**Create the washbay_test database and configure the connection using your local MySQL credentials before running integration tests. The integration test command applies Prisma migrations, so use a dedicated test database, never your development or production database.
+**Important:** Create the washbay_test database and configure the connection using your local MySQL credentials before running integration tests. The integration test command applies Prisma migrations, so use a dedicated test database, never your development or production database.
 
 Frontend component tests:
 
